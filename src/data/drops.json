@@ -1,0 +1,22 @@
+[
+    { 
+        "id": "drop_spring_2024", 
+        "name": "Spring Collection 2024", 
+        "description": "Fresh and vibrant clothing to welcome the spring season.", 
+        "heroImage": "https://placehold.co/1200x400.png", 
+        "isFeatured": true, 
+        "createdAt": "2024-01-01T12:00:00.000Z", 
+        "updatedAt": "2025-01-15T12:00:00.000Z",
+        "status": "published" 
+    },
+    { 
+        "id": "drop_new_arrivals", 
+        "name": "New Arrivals", 
+        "description": "Latest fashion trends and newest additions to our collection.", 
+        "heroImage": "https://placehold.co/1200x400.png", 
+        "isFeatured": true, 
+        "createdAt": "2024-01-01T12:00:00.000Z", 
+        "updatedAt": "2025-01-15T12:00:00.000Z",
+        "status": "published"
+    }
+]

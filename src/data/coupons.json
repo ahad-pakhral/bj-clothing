@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1704067200000abc123",
+    "code": "WELCOME20",
+    "name": "Welcome Discount",
+    "description": "Get 20% off on your first order",
+    "type": "percentage",
+    "value": 20,
+    "condition": {
+      "type": "minimum_amount",
+      "minimumAmount": 2000
+    },
+    "limit": {
+      "type": "both",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2027-11-30T18:59:00.000Z",
+      "maxUsage": 100,
+      "currentUsage": 13
+    },
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-11-02T14:29:54.762Z"
+  },
+  {
+    "id": "1704067200000def456",
+    "code": "FREESHIP",
+    "name": "Free Shipping",
+    "description": "Free delivery on all orders",
+    "type": "free_delivery",
+    "value": 0,
+    "condition": {
+      "type": "minimum_amount",
+      "minimumAmount": 1500
+    },
+    "limit": {
+      "type": "time",
+      "startDate": "2024-01-01T00:00:00.000Z",
+      "endDate": "2026-04-11T19:00:00.000Z"
+    },
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-09-11T19:50:25.257Z"
+  },
+  {
+    "id": "1704067200000ghi789",
+    "code": "SAVE500",
+    "name": "Fixed Amount Discount",
+    "description": "Save PKR 500 on orders above PKR 5000",
+    "type": "fixed_amount",
+    "value": 500,
+    "condition": {
+      "type": "minimum_amount",
+      "minimumAmount": 5000
+    },
+    "limit": {
+      "type": "usage",
+      "maxUsage": 50,
+      "currentUsage": 8
+    },
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]

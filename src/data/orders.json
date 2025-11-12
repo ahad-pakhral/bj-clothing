@@ -1,0 +1,134 @@
+[
+  {
+    "userId": "user_1754767201038",
+    "customerName": "nnamedia02",
+    "customerEmail": "nnamedia02@gmail.com",
+    "customerPhone": "03075106982",
+    "date": "2025-08-09T20:16:01.735Z",
+    "subtotal": 6200,
+    "shippingCost": 250,
+    "totalAmount": 6450,
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "prod_kheri_artisan_weave",
+        "productName": "Artisan Weave Peshawari Kheri",
+        "quantity": 1,
+        "price": 6200
+      }
+    ],
+    "shippingAddress": {
+      "street": "Jinnah Garden",
+      "city": "Islamabad",
+      "postalCode": "00000",
+      "country": "Pakistan"
+    },
+    "id": "ord_1754770563515",
+    "createdAt": "2025-08-09T20:16:03.515Z",
+    "updatedAt": "2025-08-09T20:47:00.457Z",
+    "courierDetails": null
+  },
+  {
+    "userId": "user_1754767201038",
+    "customerName": "ahad",
+    "customerEmail": "nnamedia02@gmail.com",
+    "customerPhone": "03212604122",
+    "date": "2025-08-10T00:58:26.928Z",
+    "subtotal": 12400,
+    "shippingCost": 250,
+    "totalAmount": 12650,
+    "status": "Delivered",
+    "items": [
+      {
+        "productId": "prod_kheri_artisan_weave",
+        "variantId": "prod_kheri_artisan_weave_Dark Brown_10",
+        "productName": "Artisan Weave Peshawari Kheri",
+        "variantName": "Dark Brown / 10",
+        "quantity": 1,
+        "price": 6200
+      },
+      {
+        "productId": "prod_kheri_artisan_weave",
+        "variantId": "prod_kheri_artisan_weave_Dark Brown_9",
+        "productName": "Artisan Weave Peshawari Kheri",
+        "variantName": "Dark Brown / 9",
+        "quantity": 1,
+        "price": 6200
+      }
+    ],
+    "shippingAddress": {
+      "street": "Capital Residencia Boys Hostel Room 13 Sihala",
+      "city": "Islamabad",
+      "postalCode": "46000",
+      "country": "Pakistan"
+    },
+    "orderNotes": "Bring shawarma",
+    "id": "ord_1754787506397",
+    "createdAt": "2025-08-10T00:58:26.397Z",
+    "updatedAt": "2025-08-10T08:06:15.067Z",
+    "courierDetails": "TCS tracking #12345avVFASDB65"
+  },
+  {
+    "userId": "user_1754767201038",
+    "customerName": "ahad",
+    "customerEmail": "nnamedia02@gmail.com",
+    "customerPhone": "03075106982",
+    "date": "2025-09-11T16:12:43.335Z",
+    "subtotal": 6200,
+    "shippingCost": 250,
+    "totalAmount": 6450,
+    "status": "Cancelled",
+    "items": [
+      {
+        "productId": "prod_kheri_artisan_weave",
+        "variantId": "prod_kheri_artisan_weave_Tan_8",
+        "productName": "Artisan Weave Peshawari Kheri",
+        "variantName": "Tan / 8",
+        "quantity": 1,
+        "price": 6200
+      }
+    ],
+    "shippingAddress": {
+      "street": "Jinnah Garden",
+      "city": "Islamabad",
+      "postalCode": "00000",
+      "country": "Pakistan"
+    },
+    "id": "ord_1757607163529",
+    "createdAt": "2025-09-11T16:12:43.529Z",
+    "updatedAt": "2025-09-11T16:39:02.188Z"
+  },
+  {
+    "userId": "user_1762074630888",
+    "customerName": "alik123kh",
+    "customerEmail": "alik123kh@gmail.com",
+    "customerPhone": "03212604122",
+    "date": "2025-11-02T14:29:53.856Z",
+    "subtotal": 8500,
+    "shippingCost": 250,
+    "couponDiscount": 1700,
+    "couponCode": "WELCOME20",
+    "shippingDiscount": 0,
+    "totalAmount": 7050,
+    "status": "Pending",
+    "items": [
+      {
+        "productId": "prod_silver_jhumkas",
+        "variantId": "prod_silver_jhumkas_Silver_Medium",
+        "productName": "Traditional Silver Jhumkas",
+        "variantName": "Silver / Medium",
+        "quantity": 1,
+        "price": 8500
+      }
+    ],
+    "shippingAddress": {
+      "street": "Capital Residencia Boys Hostel Room 13 Sihala",
+      "city": "Islamabad",
+      "postalCode": "46000",
+      "country": "Pakistan"
+    },
+    "id": "ord_1762093793618",
+    "createdAt": "2025-11-02T14:29:53.618Z",
+    "updatedAt": "2025-11-02T14:29:53.618Z"
+  }
+]

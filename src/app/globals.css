@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", "Inter", sans-serif;
+  font-weight: 300;
+  scroll-behavior: smooth;
+  letter-spacing: 0;
+}
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-hidden;
+  }
+
+  :root {
+    /* Gallery-Worthy Calm Theme */
+    /* Core Palette: Off-White, Cream, Light Gray, Beige, Muted Black */
+    
+    --background: 0 0% 99%; /* Off-White - Stark white background */
+    --foreground: 0 0% 18%; /* Muted Black - Very dark but not pure black */
+
+    --card: 0 0% 100%; /* Pure white for cards */
+    --card-foreground: 0 0% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 18%;
+
+    --primary: 0 0% 18%; /* Muted Black */
+    --primary-foreground: 0 0% 99%;
+
+    --secondary: 35 15% 85%; /* Light Beige */
+    --secondary-foreground: 0 0% 18%;
+
+    --muted: 0 0% 95%; /* Light Gray - for subtle backgrounds */
+    --muted-foreground: 0 0% 40%; /* Medium gray for secondary text */
+
+    --accent: 40 10% 92%; /* Cream - warm, soft accent */
+    --accent-foreground: 0 0% 18%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 99%;
+
+    --border: 0 0% 90%; /* Very light gray border */
+    --input: 0 0% 96%; /* Off-white input background */
+    --ring: 0 0% 18%; /* Muted black for focus rings */
+
+    --radius: 0.25rem; /* Minimal border radius for cleaner look */
+
+    --chart-1: 35 15% 75%; /* Beige */
+    --chart-2: 0 0% 60%; /* Medium Gray */
+    --chart-3: 40 10% 85%; /* Cream */
+    --chart-4: 0 0% 50%; /* Light Gray */
+    --chart-5: 0 0% 18%; /* Muted Black */
+
+    /* Gallery-Worthy Calm custom colors */
+    --off-white: 0 0% 99%;
+    --cream: 40 10% 92%;
+    --light-gray: 0 0% 95%;
+    --beige: 35 15% 85%;
+    --muted-black: 0 0% 18%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 15%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 45 65% 52%; /* Gold in dark mode */
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 35 15% 30%; /* Dark Beige */
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 40 10% 30%; /* Dark Cream/Beige */
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 25%;
+    --input: 0 0% 20%;
+    --ring: 45 65% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  .font-headline {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", "Inter", sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.01em;
+  }
+  
+  .font-logo {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue Light", "Helvetica Neue", "Helvetica", "Arial", "Futura", sans-serif;
+    font-weight: 100;
+    letter-spacing: 0.1em;
+    text-transform: lowercase;
+    /* Extremely clean, simple - very thin or light-weight sans-serif */
+  }
+  
+  .text-antique-gold {
+    color: hsl(var(--muted-black));
+  }
+
+  /* Custom Scrollbar Styles for WebKit browsers */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted) / 0.3);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground));
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--secondary));
+    background-clip: content-box;
+  }
+
+  /* Custom Scrollbar Styles for Firefox */
+  * {
+    scrollbar-width: auto;
+    scrollbar-color: hsl(var(--muted-foreground)) hsl(var(--muted) / 0.3);
+  }
+
+  /* Utility to hide scrollbars visually but keep functionality */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .disable-scroll-lock-compensation {
+    --removed-body-scroll-bar-size: 0px !important;
+  }
+
+  /* Prevent Radix UI scroll-lock from adding unwanted margins */
+  body[data-scroll-locked] {
+    margin-right: 0px !important;
+    padding-right: 0px !important;
+  }
+
+  /* Enhanced scroll-lock override with higher specificity */
+  body[data-scroll-locked] {
+    overflow: hidden !important;
+    overscroll-behavior: contain;
+    padding-left: 0px !important;
+    padding-top: 0px !important;
+    padding-right: 0px !important;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+    margin-right: 0px !important;
+  }
+
+  /* Additional protection against scroll compensation */
+  body[data-scroll-locked] {
+    padding-right: 0px !important;
+    margin-right: 0px !important;
+  }
+
+  /* Prevent any scroll compensation at the root level */
+  html[class*="scroll-lock"],
+  html[class*="scroll-lock"] body {
+    margin-right: 0px !important;
+    padding-right: 0px !important;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply transition-transform duration-100 ease-out;
+  }
+  .btn:active {
+    @apply transform scale-[0.98];
+  }
+
+  .button-base {
+    @apply transition-all duration-200 ease-in-out;
+  }
+  .button-base:hover {
+    @apply shadow-md brightness-105;
+  }
+  .button-base:active {
+    @apply transform scale-[0.98] brightness-100;
+  }
+
+  /* Regal Minimalism Design Styles */
+  .card-lift {
+    @apply transition-all duration-500 ease-in-out;
+  }
+  .card-lift:hover {
+    @apply transform -translate-y-2 shadow-xl;
+  }
+
+  /* Gem shimmer effect for hero images */
+  .gem-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .gem-shimmer::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+      45deg,
+      transparent 30%,
+      rgba(255, 255, 255, 0.1) 50%,
+      transparent 70%
+    );
+    transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    transition: transform 0.6s;
+    z-index: 1;
+  }
+  
+  .gem-shimmer:hover::before {
+    transform: translateX(100%) translateY(100%) rotate(45deg);
+  }
+
+  /* Subtle gradient overlays */
+  .subtle-gradient {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--background)) 0%,
+      hsl(var(--muted)) 100%
+    );
+  }
+
+  /* Input fields with premium feel */
+  .input-focus-soft {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  .input-focus-soft:focus-visible {
+    @apply border-secondary/50 ring-secondary/20 shadow-sm;
+  }
+
+  /* Navigation links with elegant underline */
+  .nav-link-animated {
+    @apply relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-secondary after:origin-bottom-right after:scale-x-0 hover:after:origin-bottom-left hover:after:scale-x-100 after:transition-transform after:duration-500 after:ease-out;
+  }
+
+  /* Gallery-Worthy Calm product card - minimal, clean */
+  .product-card-premium {
+    @apply bg-card border-0 overflow-hidden transition-opacity duration-300 ease-out;
+    box-shadow: none;
+  }
+  
+  .product-card-premium:hover {
+    @apply opacity-90;
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* Textured matte surface for product images - Stark White/Light Gray */
+  .matte-surface {
+    background-color: hsl(var(--off-white));
+    background-image: 
+      /* Subtle concrete texture */
+      radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.02) 1px, transparent 0),
+      /* Fine linen texture overlay */
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(0, 0, 0, 0.008) 2px,
+        rgba(0, 0, 0, 0.008) 4px
+      );
+    background-size: 20px 20px, 4px 4px;
+  }
+
+  /* Concrete-like texture for product backgrounds - Light Gray */
+  .textured-matte {
+    background-color: hsl(var(--light-gray));
+    background-image: 
+      /* Subtle dot pattern for depth */
+      radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.025) 1px, transparent 0),
+      /* Fine grain texture */
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 3px,
+        rgba(0, 0, 0, 0.01) 3px,
+        rgba(0, 0, 0, 0.01) 6px
+      );
+    background-size: 18px 18px, 6px 6px;
+  }
+
+  /* Fine linen texture for subtle backgrounds */
+  .linen-texture {
+    background-color: hsl(var(--off-white));
+    background-image: 
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 8px,
+        rgba(0, 0, 0, 0.008) 8px,
+        rgba(0, 0, 0, 0.008) 16px
+      );
+  }
+
+  /* Natural/Architectural Context - For hero/lifestyle shots */
+  .natural-context {
+    background-color: hsl(var(--cream));
+    background-image: 
+      /* Subtle architectural texture */
+      linear-gradient(135deg, rgba(0, 0, 0, 0.01) 0%, rgba(0, 0, 0, 0.015) 100%),
+      /* Stone-like grain */
+      radial-gradient(circle at 2px 2px, rgba(0, 0, 0, 0.015) 1px, transparent 0);
+    background-size: 100% 100%, 24px 24px;
+  }
+
+  /* Architectural backdrop - suggests permanence and quality */
+  .architectural-backdrop {
+    background: 
+      linear-gradient(180deg, 
+        hsl(var(--off-white)) 0%, 
+        hsl(var(--cream)) 50%,
+        hsl(var(--light-gray)) 100%
+      );
+    background-attachment: fixed;
+  }
+
+  /* Clean, minimal logo style - quiet signature, extremely clean and simple */
+  .logo-quiet {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue Light", "Helvetica Neue", "Helvetica", "Arial", "Futura", sans-serif;
+    font-weight: 100;
+    letter-spacing: 0.1em;
+    text-transform: lowercase;
+    color: hsl(var(--muted-black));
+    text-decoration: none;
+    font-size: 1.125rem;
+    line-height: 1.2;
+    /* Very thin/light-weight font - feels like a quiet signature, not a shout */
+  }
+  
+  .logo-quiet:hover {
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+  }
+  
+  /* Gallery-Worthy Calm Typography - Minimal hierarchy */
+  /* Highly legible, clean sans-serif with generous white space */
+  .text-gallery-heading {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.01em;
+    line-height: 1.5;
+    color: hsl(var(--muted-black));
+  }
+  
+  .text-gallery-body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-weight: 300;
+    letter-spacing: 0;
+    line-height: 1.8;
+    color: hsl(var(--foreground));
+  }
+  
+  /* Product name - minimal weight, slightly emphasized */
+  .text-gallery-product-name {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.01em;
+    line-height: 1.6;
+    color: hsl(var(--muted-black));
+  }
+  
+  /* Price - slightly bolder weight for minimal hierarchy */
+  .text-gallery-price {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: hsl(var(--muted-black));
+  }
+
+  /* Generous white space wrapper for text blocks */
+  .gallery-text-block {
+    padding: 1.5rem 0;
+    margin: 2rem 0;
+  }
+
+  .gallery-text-block-sm {
+    padding: 1rem 0;
+    margin: 1.5rem 0;
+  }
+
+  /* Restore padding for containers on mobile, but keep header and footer minimal */
+  /* Also remove max-width constraints on mobile for full-width */
+  @media (max-width: 767px) {
+    .container {
+      padding-left: 0.75rem !important; /* 12px - restored padding for content */
+      padding-right: 0.75rem !important; /* 12px - restored padding for content */
+      max-width: 100% !important; /* Remove width constraints on mobile */
+      width: 100% !important; /* Ensure full width */
+    }
+    
+    /* Keep header with minimal padding */
+    header .container {
+      padding-left: 0.125rem !important; /* 2px - minimal padding for header */
+      padding-right: 0.125rem !important; /* 2px - minimal padding for header */
+    }
+    
+    /* Footer with moderate padding */
+    footer .container {
+      padding-left: 0.5rem !important; /* 8px - moderate padding for footer */
+      padding-right: 0.5rem !important; /* 8px - moderate padding for footer */
+    }
+  }
+}
+
+/* Ultra-comprehensive scroll compensation prevention */
+body[data-scroll-locked] {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+/* Target any inline styles that might add compensation */
+body[style*="margin-right"],
+body[style*="padding-right"] {
+  margin-right: 0px !important;
+  padding-right: 0px !important;
+}
+
+/* Additional protection for any Radix-related scroll lock */
+body[data-radix-scroll-locked],
+body[data-scroll-locked="true"] {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+/* Prevent any scroll compensation regardless of how it's applied */
+body[style],
+body[data-scroll-locked],
+body.scroll-locked {
+  margin-left: 0px !important;
+  margin-right: 0px !important;
+  margin-top: 0px !important;
+  margin-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+}

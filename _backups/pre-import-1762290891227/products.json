@@ -1,0 +1,564 @@
+[
+  {
+    "id": "prod_classic_white_tshirt",
+    "name": "Classic White T-Shirt",
+    "price": 2500,
+    "originalPrice": null,
+    "image": "",
+    "categoryId": "cat_t_shirts",
+    "collectionId": "col_casual_wear",
+    "dropId": "drop_new_arrivals",
+    "rating": 4.8,
+    "materials": [
+      "100% Cotton",
+      "Premium Quality",
+      "Comfortable Fit"
+    ],
+    "occasion": "Casual",
+    "description": "Essential white t-shirt made from premium cotton. Perfect for everyday wear, this classic piece is comfortable, durable, and versatile.",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 4,
+        "id": "prod_classic_white_tshirt_White_S"
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 8,
+        "id": "prod_classic_white_tshirt_White_M"
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 3,
+        "id": "prod_classic_white_tshirt_White_L"
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 2,
+        "id": "prod_classic_white_tshirt_White_XL"
+      },
+      {
+        "color": "White",
+        "size": "XXL",
+        "stock": 0,
+        "id": "prod_classic_white_tshirt_White_XXL"
+      },
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 0,
+        "id": "prod_classic_white_tshirt_Black_S"
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 5,
+        "id": "prod_classic_white_tshirt_Black_M"
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 6,
+        "id": "prod_classic_white_tshirt_Black_L"
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 4,
+        "id": "prod_classic_white_tshirt_Black_XL"
+      },
+      {
+        "color": "Black",
+        "size": "XXL",
+        "stock": 0,
+        "id": "prod_classic_white_tshirt_Black_XXL"
+      },
+      {
+        "color": "Navy",
+        "size": "S",
+        "stock": 3,
+        "id": "prod_classic_white_tshirt_Navy_S"
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 6,
+        "id": "prod_classic_white_tshirt_Navy_M"
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 0,
+        "id": "prod_classic_white_tshirt_Navy_L"
+      },
+      {
+        "color": "Grey",
+        "size": "M",
+        "stock": 5,
+        "id": "prod_classic_white_tshirt_Grey_M"
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "stock": 4,
+        "id": "prod_classic_white_tshirt_Grey_L"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2024-07-25T12:00:00.000Z",
+    "updatedAt": "2025-11-02T10:22:58.026Z",
+    "images": [],
+    "name_keywords": [
+      "classic",
+      "white",
+      "tshirt",
+      "t-shirt"
+    ]
+  },
+  {
+    "id": "prod_formal_dress_shirt",
+    "name": "Formal Dress Shirt",
+    "price": 4500,
+    "originalPrice": 5500,
+    "image": "",
+    "categoryId": "cat_shirts",
+    "collectionId": "col_premium_fashion",
+    "dropId": "drop_spring_2024",
+    "rating": 4.9,
+    "materials": [
+      "Premium Cotton",
+      "Formal Fit",
+      "Wrinkle-Resistant"
+    ],
+    "occasion": "Formal",
+    "description": "Elegant formal dress shirt perfect for office wear and special occasions. Made from premium cotton with a crisp, professional look.",
+    "availableColors": [
+      "White",
+      "Light Blue",
+      "Navy"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "color": "White",
+        "size": "S",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_White_S"
+      },
+      {
+        "color": "White",
+        "size": "M",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_White_M"
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "stock": 10,
+        "id": "prod_formal_dress_shirt_White_L"
+      },
+      {
+        "color": "White",
+        "size": "XL",
+        "stock": 7,
+        "id": "prod_formal_dress_shirt_White_XL"
+      },
+      {
+        "color": "White",
+        "size": "XXL",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_White_XXL"
+      },
+      {
+        "color": "Light Blue",
+        "size": "S",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_Light Blue_S"
+      },
+      {
+        "color": "Light Blue",
+        "size": "M",
+        "stock": 5,
+        "id": "prod_formal_dress_shirt_Light Blue_M"
+      },
+      {
+        "color": "Light Blue",
+        "size": "L",
+        "stock": 8,
+        "id": "prod_formal_dress_shirt_Light Blue_L"
+      },
+      {
+        "color": "Light Blue",
+        "size": "XL",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_Light Blue_XL"
+      },
+      {
+        "color": "Light Blue",
+        "size": "XXL",
+        "stock": 0,
+        "id": "prod_formal_dress_shirt_Light Blue_XXL"
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 6,
+        "id": "prod_formal_dress_shirt_Navy_M"
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 4,
+        "id": "prod_formal_dress_shirt_Navy_L"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2024-07-20T12:00:00.000Z",
+    "updatedAt": "2025-11-02T10:25:41.823Z",
+    "images": [],
+    "name_keywords": [
+      "formal",
+      "dress",
+      "shirt"
+    ]
+  },
+  {
+    "id": "prod_denim_jeans",
+    "name": "Classic Denim Jeans",
+    "price": 3500,
+    "originalPrice": null,
+    "image": "",
+    "categoryId": "cat_pants",
+    "collectionId": "col_casual_wear",
+    "dropId": "drop_new_arrivals",
+    "rating": 4.7,
+    "materials": [
+      "100% Denim",
+      "Comfortable Fit",
+      "Durable Construction"
+    ],
+    "occasion": "Casual",
+    "description": "Classic denim jeans with a comfortable fit. Perfect for everyday wear, these jeans are durable and stylish.",
+    "availableColors": [
+      "Blue",
+      "Black",
+      "Light Blue"
+    ],
+    "availableSizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "variants": [
+      {
+        "color": "Blue",
+        "size": "28",
+        "stock": 0,
+        "id": "prod_denim_jeans_Blue_28"
+      },
+      {
+        "color": "Blue",
+        "size": "30",
+        "stock": 4,
+        "id": "prod_denim_jeans_Blue_30"
+      },
+      {
+        "color": "Blue",
+        "size": "32",
+        "stock": 5,
+        "id": "prod_denim_jeans_Blue_32"
+      },
+      {
+        "color": "Blue",
+        "size": "34",
+        "stock": 0,
+        "id": "prod_denim_jeans_Blue_34"
+      },
+      {
+        "color": "Blue",
+        "size": "36",
+        "stock": 0,
+        "id": "prod_denim_jeans_Blue_36"
+      },
+      {
+        "color": "Blue",
+        "size": "38",
+        "stock": 0,
+        "id": "prod_denim_jeans_Blue_38"
+      },
+      {
+        "color": "Black",
+        "size": "30",
+        "stock": 3,
+        "id": "prod_denim_jeans_Black_30"
+      },
+      {
+        "color": "Black",
+        "size": "32",
+        "stock": 6,
+        "id": "prod_denim_jeans_Black_32"
+      },
+      {
+        "color": "Black",
+        "size": "34",
+        "stock": 0,
+        "id": "prod_denim_jeans_Black_34"
+      },
+      {
+        "color": "Light Blue",
+        "size": "30",
+        "stock": 0,
+        "id": "prod_denim_jeans_Light Blue_30"
+      },
+      {
+        "color": "Light Blue",
+        "size": "32",
+        "stock": 0,
+        "id": "prod_denim_jeans_Light Blue_32"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2024-08-01T12:00:00.000Z",
+    "updatedAt": "2025-11-02T10:21:30.247Z",
+    "images": [],
+    "name_keywords": [
+      "denim",
+      "jeans",
+      "classic"
+    ]
+  },
+  {
+    "id": "prod_summer_dress",
+    "name": "Floral Summer Dress",
+    "price": 5500,
+    "originalPrice": 6500,
+    "image": "",
+    "categoryId": "cat_dresses",
+    "collectionId": "col_summer_collection",
+    "dropId": "drop_spring_2024",
+    "rating": 4.6,
+    "materials": [
+      "Cotton Blend",
+      "Lightweight",
+      "Breathable"
+    ],
+    "occasion": "Casual",
+    "description": "Beautiful floral summer dress perfect for warm weather. Lightweight and comfortable, this dress is ideal for casual outings and summer events.",
+    "availableColors": [
+      "Floral Print",
+      "Solid Blue",
+      "Solid Pink"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "color": "Floral Print",
+        "size": "S",
+        "stock": 0,
+        "id": "prod_summer_dress_Floral Print_S"
+      },
+      {
+        "color": "Floral Print",
+        "size": "M",
+        "stock": 14,
+        "id": "prod_summer_dress_Floral Print_M"
+      },
+      {
+        "color": "Floral Print",
+        "size": "L",
+        "stock": 8,
+        "id": "prod_summer_dress_Floral Print_L"
+      },
+      {
+        "color": "Floral Print",
+        "size": "XL",
+        "stock": 0,
+        "id": "prod_summer_dress_Floral Print_XL"
+      },
+      {
+        "color": "Solid Blue",
+        "size": "S",
+        "stock": 12,
+        "id": "prod_summer_dress_Solid Blue_S"
+      },
+      {
+        "color": "Solid Blue",
+        "size": "M",
+        "stock": 10,
+        "id": "prod_summer_dress_Solid Blue_M"
+      },
+      {
+        "color": "Solid Blue",
+        "size": "L",
+        "stock": 0,
+        "id": "prod_summer_dress_Solid Blue_L"
+      },
+      {
+        "color": "Solid Pink",
+        "size": "M",
+        "stock": 8,
+        "id": "prod_summer_dress_Solid Pink_M"
+      },
+      {
+        "color": "Solid Pink",
+        "size": "L",
+        "stock": 6,
+        "id": "prod_summer_dress_Solid Pink_L"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2024-08-05T12:00:00.000Z",
+    "updatedAt": "2025-11-02T14:29:53.619Z",
+    "images": [],
+    "name_keywords": [
+      "summer",
+      "dress",
+      "floral"
+    ]
+  },
+  {
+    "id": "prod_casual_hoodie",
+    "name": "Casual Hoodie",
+    "price": 4200,
+    "originalPrice": null,
+    "image": "",
+    "categoryId": "cat_men",
+    "collectionId": "col_casual_wear",
+    "dropId": "drop_new_arrivals",
+    "rating": 5,
+    "materials": [
+      "Cotton Blend",
+      "Soft Fleece",
+      "Comfortable Fit"
+    ],
+    "occasion": "Casual",
+    "description": "Comfortable and stylish hoodie perfect for casual wear. Made from soft cotton blend with a cozy fleece interior.",
+    "availableColors": [
+      "Black",
+      "Grey",
+      "Navy",
+      "Red"
+    ],
+    "availableSizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "variants": [
+      {
+        "color": "Black",
+        "size": "S",
+        "stock": 0,
+        "id": "prod_casual_hoodie_Black_S"
+      },
+      {
+        "color": "Black",
+        "size": "M",
+        "stock": 3,
+        "id": "prod_casual_hoodie_Black_M"
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "stock": 2,
+        "id": "prod_casual_hoodie_Black_L"
+      },
+      {
+        "color": "Black",
+        "size": "XL",
+        "stock": 0,
+        "id": "prod_casual_hoodie_Black_XL"
+      },
+      {
+        "color": "Black",
+        "size": "XXL",
+        "stock": 0,
+        "id": "prod_casual_hoodie_Black_XXL"
+      },
+      {
+        "color": "Grey",
+        "size": "S",
+        "stock": 4,
+        "id": "prod_casual_hoodie_Grey_S"
+      },
+      {
+        "color": "Grey",
+        "size": "M",
+        "stock": 3,
+        "id": "prod_casual_hoodie_Grey_M"
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "stock": 0,
+        "id": "prod_casual_hoodie_Grey_L"
+      },
+      {
+        "color": "Navy",
+        "size": "M",
+        "stock": 5,
+        "id": "prod_casual_hoodie_Navy_M"
+      },
+      {
+        "color": "Navy",
+        "size": "L",
+        "stock": 4,
+        "id": "prod_casual_hoodie_Navy_L"
+      },
+      {
+        "color": "Red",
+        "size": "M",
+        "stock": 3,
+        "id": "prod_casual_hoodie_Red_M"
+      },
+      {
+        "color": "Red",
+        "size": "L",
+        "stock": 2,
+        "id": "prod_casual_hoodie_Red_L"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2024-08-10T12:00:00.000Z",
+    "updatedAt": "2025-11-02T09:54:18.504Z",
+    "images": [],
+    "name_keywords": [
+      "casual",
+      "hoodie",
+      "sweatshirt"
+    ]
+  }
+]

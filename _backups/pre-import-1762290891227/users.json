@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mock-admin-uid",
+    "uid": "mock-admin-uid",
+    "email": "admin@example.com",
+    "displayName": "Admin User",
+    "role": "admin",
+    "createdAt": "2024-01-01T12:00:00.000Z",
+    "updatedAt": "2025-09-11T14:16:57.210Z"
+  },
+  {
+    "id": "mock-user-uid",
+    "uid": "mock-user-uid",
+    "email": "user@example.com",
+    "displayName": "Demo User",
+    "role": "user",
+    "createdAt": "2024-01-01T12:00:00.000Z",
+    "updatedAt": "2024-01-01T12:00:00.000Z"
+  },
+  {
+    "id": "user_1754767201038",
+    "uid": "user_1754767201038",
+    "email": "nnamedia02@gmail.com",
+    "displayName": "ahad",
+    "role": "admin",
+    "createdAt": "2025-08-09T19:20:01.038Z",
+    "updatedAt": "2025-08-10T00:10:14.535Z"
+  },
+  {
+    "id": "user_1762074630888",
+    "uid": "user_1762074630889",
+    "email": "alik123kh@gmail.com",
+    "displayName": "alik123kh",
+    "role": "admin",
+    "createdAt": "2025-11-02T09:10:30.889Z",
+    "updatedAt": "2025-01-15T12:00:00.000Z"
+  }
+]

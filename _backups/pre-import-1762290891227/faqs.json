@@ -1,0 +1,50 @@
+[
+  { 
+    "id": "faq_1", 
+    "question": "What is your return policy?", 
+    "answer": "We offer a 14-day return policy for unworn clothing items in their original packaging with tags attached. Sale items and undergarments cannot be returned. Please visit our returns page for more details.", 
+    "order": 1, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  },
+  { 
+    "id": "faq_2", 
+    "question": "What sizes do you offer?", 
+    "answer": "We offer a wide range of sizes from XS to XXL. Each product page includes detailed size charts to help you find the perfect fit. If you're unsure about sizing, please contact our customer service team.", 
+    "order": 2, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  },
+  { 
+    "id": "faq_3", 
+    "question": "Can I exchange items for a different size?", 
+    "answer": "Absolutely! We offer free size exchanges within 14 days of purchase. Items must be unworn with tags attached. Please contact us to initiate an exchange.", 
+    "order": 3, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  },
+  { 
+    "id": "faq_4", 
+    "question": "What materials are used in your clothing?", 
+    "answer": "We use high-quality materials including cotton, polyester blends, denim, and other premium fabrics. Each product listing includes detailed material information. We prioritize comfort, durability, and sustainability.", 
+    "order": 4, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  },
+  { 
+    "id": "faq_5", 
+    "question": "How do I care for my clothing?", 
+    "answer": "We provide detailed care instructions with each purchase. Generally, follow the washing instructions on the label. Most items can be machine washed on gentle cycle, and we recommend air drying when possible to maintain fabric quality.", 
+    "order": 5, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  },
+  { 
+    "id": "faq_6", 
+    "question": "Do you offer international shipping?", 
+    "answer": "Yes! We ship worldwide. Shipping costs and delivery times vary by location. Please check our shipping page for detailed information about rates and estimated delivery times to your country.", 
+    "order": 6, 
+    "createdAt": "2024-01-01T12:00:00.000Z", 
+    "updatedAt": "2025-01-15T12:00:00.000Z" 
+  }
+]

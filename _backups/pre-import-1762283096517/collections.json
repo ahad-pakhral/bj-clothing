@@ -1,0 +1,35 @@
+[
+  {
+    "id": "col_premium_fashion",
+    "name": "Premium Fashion",
+    "description": "Discover our exclusive collection of high-quality fashion pieces.",
+    "image": "https://placehold.co/800x600.png",
+    "heroImage": "https://placehold.co/1200x400.png",
+    "isFeatured": true,
+    "createdAt": "2024-01-01T12:00:00.000Z",
+    "updatedAt": "2025-01-15T12:00:00.000Z",
+    "status": "published"
+  },
+  {
+    "id": "col_summer_collection",
+    "name": "Summer Collection",
+    "description": "Stay cool and stylish with our summer essentials.",
+    "image": "https://placehold.co/800x600.png",
+    "heroImage": "https://placehold.co/1200x400.png",
+    "isFeatured": false,
+    "createdAt": "2024-01-01T12:00:00.000Z",
+    "updatedAt": "2025-01-15T12:00:00.000Z",
+    "status": "published"
+  },
+  {
+    "id": "col_casual_wear",
+    "name": "Casual Wear",
+    "description": "Comfortable and stylish everyday clothing.",
+    "image": "https://placehold.co/800x600.png",
+    "heroImage": "https://placehold.co/1200x400.png",
+    "isFeatured": true,
+    "createdAt": "2024-01-01T12:00:00.000Z",
+    "updatedAt": "2025-01-15T12:00:00.000Z",
+    "status": "published"
+  }
+]

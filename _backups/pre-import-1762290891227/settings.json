@@ -1,0 +1,183 @@
+{
+  "homepageConfig": {
+    "id": "main",
+    "heroImageURL": "",
+    "showFeaturedCollection": true,
+    "featuredCollectionId": "col_premium_fashion",
+    "showFeaturedDrop": true,
+    "featuredDropId": "drop_spring_2024",
+    "showFeaturedCategories": false,
+    "featuredCategoryIds": [
+      "cat_t_shirts",
+      "cat_dresses",
+      "cat_pants"
+    ],
+    "updatedAt": "2025-11-02T09:20:16.189Z"
+  },
+  "siteSettings": {
+    "siteBannerText": "Free Shipping on All Orders Over PKR 8,000!",
+    "showSiteBanner": true,
+    "contactInfo": {
+      "email": "support@bjclothing.com",
+      "phone": "+92 333 1234567",
+      "address": "Fashion District, Main Boulevard, Lahore, Pakistan"
+    },
+    "headerConfig": {
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Shop",
+          "href": "/shop"
+        },
+        {
+          "text": "Collections",
+          "href": "/collections"
+        },
+        {
+          "text": "Dresses",
+          "href": "/categories/cat_dresses"
+        }
+      ]
+    },
+    "footerConfig": {
+      "columns": [
+        {
+          "title": "Shop",
+          "links": [
+            {
+              "text": "All Clothing",
+              "href": "/shop"
+            },
+            {
+              "text": "Collections",
+              "href": "/collections"
+            },
+            {
+              "text": "T-Shirts",
+              "href": "/categories/cat_t_shirts"
+            },
+            {
+              "text": "New Arrivals",
+              "href": "/drops/drop_new_arrivals"
+            }
+          ]
+        },
+        {
+          "title": "About",
+          "links": [
+            {
+              "text": "Our Story",
+              "href": "/about"
+            },
+            {
+              "text": "Craftsmanship",
+              "href": "/about"
+            },
+            {
+              "text": "Care Instructions",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Support",
+          "links": [
+            {
+              "text": "Contact Us",
+              "href": "/contact-us"
+            },
+            {
+              "text": "FAQs",
+              "href": "/faqs"
+            },
+            {
+              "text": "Shipping & Returns",
+              "href": "#"
+            }
+          ]
+        }
+      ]
+    },
+    "orderNotificationEmails": [
+      "alik123kh@gmail.com"
+    ],
+    "verifiedSenderEmail": "nnamedia01@gmail.com",
+    "developerMode_disableCache": true,
+    "activeTheme": "regalMinimalism",
+    "themeContent": {
+      "regalMinimalism": {
+        "home_hero_title": "Timeless Style, Designed for You.",
+        "home_hero_subtitle": "Discover stylish clothing and premium fashion. Each piece is carefully curated to provide comfort, style, and quality for your everyday wardrobe.",
+        "home_craftsmanship_title": "Quality Fashion",
+        "home_craftsmanship_subtitle": "Our Promise",
+        "home_craftsmanship_body": "Our clothing represents a commitment to quality and style. We source only the finest materials and work with trusted manufacturers to ensure exceptional quality and lasting comfort. Every piece is selected with care, ensuring you look and feel your best.",
+        "home_craftsmanship_button_text": "Discover Our Craft",
+        "home_craftsmanship_button_url": "/about",
+        "home_craftsmanship_button_enabled": true,
+        "about_title": "About BJ CLOTHING",
+        "about_subtitle": "Where Style Meets Quality",
+        "about_body": "Founded on the principles of authenticity, quality, and timeless design, BJ CLOTHING is your premier destination for stylish clothing and premium fashion. For years, we have curated collections that blend contemporary style with exceptional quality. Each piece is carefully selected to provide unparalleled comfort, durability, and style. We believe that clothing is more than just fabric—it's a way to express your personality and feel confident in every moment. Thank you for being a part of our journey.",
+        "about_image_url": "https://placehold.co/1200x800.png",
+        "shop_title": "Our Collection",
+        "shop_subtitle": "Discover stylish clothing and premium fashion.",
+        "collections_title": "Our Collections",
+        "collections_subtitle": "Explore specially curated selections for every occasion.",
+        "contact_title": "Get in Touch",
+        "contact_subtitle": "We'd love to hear from you. Reach out with any questions or inquiries.",
+        "faqs_title": "Frequently Asked Questions",
+        "faqs_subtitle": "Find answers to common questions about our products, services, and policies.",
+        "home_hero_button_enabled": true,
+        "home_hero_button_text": "explore categories",
+        "home_hero_button_url": "/categories"
+      },
+      "traditionalGold": {
+        "home_hero_title": "The Soul of Timeless Beauty, Reimagined.",
+        "home_hero_subtitle": "Where tradition meets modern elegance. Our clothing is carefully selected with passion, combining timeless style with contemporary design.",
+        "home_craftsmanship_title": "Quality Craftsmanship",
+        "home_craftsmanship_subtitle": "The Art of Fashion",
+        "home_craftsmanship_body": "We honor the legacy of quality fashion. We meticulously select premium materials and work with skilled manufacturers to create pieces of beauty and quality that you can wear with confidence.",
+        "home_craftsmanship_button_text": "Explore Our Craft",
+        "home_craftsmanship_button_url": "/about",
+        "home_craftsmanship_button_enabled": true,
+        "about_title": "The BJ CLOTHING Story",
+        "about_subtitle": "Fashion Forward",
+        "about_body": "BJ CLOTHING was born from a passion for contemporary fashion and style. Our mission is to provide quality clothing that makes you look and feel great, combining modern trends with timeless appeal.",
+        "about_image_url": "https://placehold.co/1200x800.png",
+        "shop_title": "Our Collection",
+        "shop_subtitle": "Browse our stylish clothing selection.",
+        "collections_title": "Curated Collections",
+        "collections_subtitle": "Handpicked selections for the fashion-conscious.",
+        "contact_title": "Connect With Us",
+        "contact_subtitle": "For inquiries, support, or just to say hello.",
+        "faqs_title": "Your Questions, Answered",
+        "faqs_subtitle": "Everything you need to know about BJ CLOTHING."
+      },
+      "classicPlatinum": {
+        "home_hero_title": "Elegant Simplicity.",
+        "home_hero_subtitle": "A curated collection of clothing, defined by minimalist design and superior quality. For the modern individual.",
+        "home_craftsmanship_title": "The Art of Minimalism",
+        "home_craftsmanship_subtitle": "Our Philosophy",
+        "home_craftsmanship_body": "We believe in the power of understated elegance. Our selection process focuses on simplicity, emphasizing form, premium materials, and flawless quality in every piece.",
+        "home_craftsmanship_button_text": "Learn about our Design",
+        "home_craftsmanship_button_url": "/about",
+        "home_craftsmanship_button_enabled": true,
+        "about_title": "Who We Are",
+        "about_subtitle": "A Study in Elegance",
+        "about_body": "BJ CLOTHING was founded on the idea that true style is timeless and understated. We curate clothing that transcends trends, focusing on clean lines, impeccable quality, and a quiet confidence.",
+        "about_image_url": "https://placehold.co/1200x800.png",
+        "shop_title": "The Collection",
+        "shop_subtitle": "Explore our curated selection of premium fashion.",
+        "collections_title": "Series",
+        "collections_subtitle": "Thematically grouped pieces for a cohesive aesthetic.",
+        "contact_title": "Contact",
+        "contact_subtitle": "For inquiries and support.",
+        "faqs_title": "Information",
+        "faqs_subtitle": "Frequently asked questions."
+      }
+    },
+    "updatedAt": "2025-11-04T17:39:50.273Z"
+  }
+}

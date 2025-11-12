@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-11-05T15:59:00.861Z",
+  "files": [
+    "categories.json",
+    "collections.json",
+    "coupons.json",
+    "drops.json",
+    "faqs.json",
+    "orders.json",
+    "products.json",
+    "reviews.json",
+    "settings.json",
+    "users.json"
+  ],
+  "fileCount": 10
+}
